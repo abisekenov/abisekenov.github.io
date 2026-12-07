@@ -20,12 +20,11 @@ cv:
         degree: PhD
         date:
         start_date: 2024-03
-        end_date: 2026-12
+        end_date: 2027-07
         location: Suzhou, China
         summary:
         highlights:
-         - Thesis have been submitted on 27th of October
-         - Expected defence in November
+         - Pass with minor modifications
          - Diploma is expected by July of 2027
         #   - NSF Graduate Research Fellowship, Siebel Scholar (Class of 2022)
       - institution: Nazarbayev University
