@@ -16,11 +16,9 @@
 Suzhou, China
 
 
-Mar 2024 – Dec 2026
+Mar 2024 – July 2027
 
-- Thesis have been submitted on 27th of October
-
-- Expected defence in November
+- Pass with minor modifications
 
 - Diploma is expected by July of 2027
 
@@ -67,7 +65,7 @@ Mar 2024 – present
 
 
 
-2 years 9 months
+2 years 10 months
 
 
 
