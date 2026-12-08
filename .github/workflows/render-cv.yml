@@ -9,6 +9,7 @@ on:
       - "assets/rendercv/design.yaml"
       - "assets/rendercv/locale.yaml"
       - "assets/rendercv/settings.yaml"
+      - "assets/rendercv/Abylay_Bissekenov_CV.yaml"
   workflow_call:
   workflow_dispatch:
 permissions:
